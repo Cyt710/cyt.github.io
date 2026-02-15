@@ -1,2 +1,2 @@
-# cyt.github.io
+# cyt
 Personal Website
